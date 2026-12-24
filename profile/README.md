@@ -1,18 +1,15 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mebelok/.github/main/profile/banner-dark.svg">
-    <img alt="МебельОК — Engineering" src="https://raw.githubusercontent.com/Mebelok/.github/main/profile/banner-light.svg" width="100%">
-  </picture>
-</div>
+# МебельОК Engineering
 
-<p align="center">
-  <b>МебельОК</b> — онлайн-гіпермаркет меблів з доставкою по всій Україні.<br>
-  Це офіційний акаунт інженерної команди сайту <a href="https://www.mebelok.com/uk-ua/">mebelok.com</a>.
-</p>
+![Концепт цифрового проєктування меблів: готовий диван, його 3D-сітка та окремі деталі](./engineering.jpg)
 
-Код магазину закритий. Кожна зміна проходить рев'ю та автоматичні перевірки, перш ніж потрапити на сайт.
+Ми розвиваємо цифрові сервіси **МебельОК**, українського онлайн-магазину меблів. Наша мета — допомогти людям вибрати меблі, які підійдуть до їхнього простору.
 
-- **Покупцям:** замовлення та підтримка — на [сайті](https://www.mebelok.com/uk-ua/) або за номером 0 800 212 662 (безкоштовно).
-- **Партнерам:** [контакти компанії](https://www.mebelok.com/uk-ua/contact/).
+### Що можна спробувати
 
-<sub>Official engineering account of MebelOK, a Ukrainian online furniture retailer. Source code is private.</sub>
+- **[3D-конструктор кухні](https://www.mebelok.com/uk-ua/online-kalkulyator-kuhni/)** — скомбінуйте модулі, перегляньте результат у 3D та збережіть проєкт.
+- **[Каталог меблів](https://www.mebelok.com/uk-ua/)** — порівняйте товари та знайдіть варіант для своєї оселі.
+- **[Консультації та шоуруми](https://www.mebelok.com/uk-ua/contact/)** — зв’яжіться з командою або оберіть магазин.
+
+В інженерній роботі ми поєднуємо веброзробку, 3D-візуалізацію й автоматизовані перевірки. Вихідний код магазину зберігається у приватних репозиторіях.
+
+<sub>Engineering for MebelOK, a Ukrainian online furniture retailer. Explore the public 3D kitchen planner and furniture catalog above.</sub>
