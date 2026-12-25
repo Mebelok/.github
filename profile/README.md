@@ -2,6 +2,8 @@
 
 ![Концепт цифрового проєктування меблів: готовий диван, його 3D-сітка та окремі деталі](./engineering.jpg)
 
+Це офіційний акаунт інженерної команди сайту [mebelok.com](https://www.mebelok.com/uk-ua/).
+
 Ми розвиваємо цифрові сервіси **МебельОК**, українського онлайн-магазину меблів. Наша мета — допомогти людям вибрати меблі, які підійдуть до їхнього простору.
 
 ### Що можна спробувати
@@ -9,7 +11,8 @@
 - **[3D-конструктор кухні](https://www.mebelok.com/uk-ua/online-kalkulyator-kuhni/)** — скомбінуйте модулі, перегляньте результат у 3D та збережіть проєкт.
 - **[Каталог меблів](https://www.mebelok.com/uk-ua/)** — порівняйте товари та знайдіть варіант для своєї оселі.
 - **[Консультації та шоуруми](https://www.mebelok.com/uk-ua/contact/)** — зв’яжіться з командою або оберіть магазин.
+- **Підтримка покупців** — на [сайті](https://www.mebelok.com/uk-ua/) або за номером 0 800 212 662 (безкоштовно).
 
 В інженерній роботі ми поєднуємо веброзробку, 3D-візуалізацію й автоматизовані перевірки. Вихідний код магазину зберігається у приватних репозиторіях.
 
-<sub>Engineering for MebelOK, a Ukrainian online furniture retailer. Explore the public 3D kitchen planner and furniture catalog above.</sub>
+<sub>Official engineering account of MebelOK, a Ukrainian online furniture retailer. Source code is private. Explore the public 3D kitchen planner and furniture catalog above.</sub>
